@@ -5,7 +5,7 @@ Preparar el entorno para realizar las diversas prácticas a realizar durante el 
 ***
 
 ### Descargar Cmder
-1. Visita la página oficial** de Cmder en [su sitio web](https://cmder.app/).
+1. Visita la página oficial de Cmder en [su sitio web](https://cmder.app/).
 1. Elige la versión** que prefieras: la versión **Mini** (~11.7MB) o la versión **Full** (~158MB), que incluye Git para Windows.
 1. Descarga el archivo ZIP** correspondiente.
 1. Extrae el contenido** en una carpeta de tu elección (por ejemplo, `C:\Cmder`).
@@ -28,7 +28,7 @@ Configurar las variables de entorno**:
 
 ***
 
-### Descargar algún IDE para trabajar el proyecto: puede ser Visual Studio Code, VS Codium, IntelliJ, Apache NetBeans, Eclipse, etc.
+### Descarga de IDE (Visual Studio Code)
 
 1. Descargar el instalador**: Ve a la página oficial de [Visual Studio Code](https://code.visualstudio.com/download) y descarga la versión para Windows.
 1. Ejecutar el instalador**: Abre el archivo `.exe` descargado y sigue los pasos de instalación.
@@ -78,7 +78,31 @@ Durante la instalación, verás varias configuraciones. Aquí te dejo algunas re
   Esto debe mostrar la versión de Git instalada.
 ***
 
-### Crear una cuenta en GitHub con su correo institucional. (Pueden crear su cuenta en otro repositorio de su preferencia si ya saben ocuparlo)
+### Crear una cuenta en GitHub
+Ir a la página de registro**  
+   - Visita [GitHub](https://github.com/join) y haz clic en **"Sign up"**.
+
+Ingresar tus datos**  
+   - Escribe tu **correo electrónico**, **nombre de usuario** y **contraseña**.  
+   - GitHub recomienda una contraseña segura con al menos 15 caracteres o 8 caracteres con números y letras.
+
+3. **Verificar tu correo electrónico**  
+   - GitHub enviará un código de verificación a tu correo.  
+   - Ingresa el código para confirmar tu cuenta.
+
+4. **Elegir un plan**  
+   - Puedes seleccionar **GitHub Free** o **GitHub Pro**, según tus necesidades.
+
+5. **Configurar autenticación en dos pasos (2FA)**  
+   - Se recomienda activar la **autenticación en dos factores** para mayor seguridad.
+
+6. **Explorar GitHub**  
+   - Una vez creada tu cuenta, puedes empezar a crear repositorios y colaborar con otros desarrolladores.  
+   - Puedes seguir la guía oficial de GitHub [aquí](https://docs.github.com/es/get-started/start-your-journey/creating-an-account-on-github) para más detalles.
+
+
+***
+
 ### Opcional: Descargar una herramienta para creación de diagramas: puede ser draw.io
 ### Opcional: Descargar GitHub Desktop
 
