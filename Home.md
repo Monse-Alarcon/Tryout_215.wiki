@@ -1,25 +1,22 @@
-# Preparación de entorno de desarrollo :mag_right:
+# Preparación de entorno de desarrollo 𓂃⋆.˚
 
 Preparar el entorno para realizar las diversas prácticas a realizar durante el cuatrimestre.
 
 ***
 
-### Descargar Cmder
+### Descargar Cmder ⋆.˚ ────୨ৎ──── ⋆.˚
 1. Visitar la página oficial de Cmder en [su sitio web](https://cmder.app/).
 1. Elegir la versión que prefieras: la versión **Mini** (~11.7MB) o la versión **Full** (~158MB), que incluye Git para Windows.
 1. Descargar el archivo ZIP correspondiente.
 1. Extraer el contenido en una carpeta de elección.
 1. Ejecutar **Cmder** abriendo `Cmder.exe` desde la carpeta donde lo extrajiste.
 
-
 <img src="https://github.com/user-attachments/assets/9fac87da-e4e4-4463-9076-2f1006809f4a" alt="Descripción" width="300" height="50">
-
-
 
 ***
 
-### Instalar Java JDK
-1. Ve a la página oficial de [Oracle]( https://www.oracle.com/java/technologies/downloads/) y descarga la última versión del Java Development Kit (JDK) para tu sistema operativo.
+### Instalar Java JDK ⋆.˚ ────୨ৎ──── ⋆.˚
+1. Ve a la página oficial de [Oracle]( https://www.oracle.com/java/technologies/downloads/) y descarga la última versión del Java Development Kit (JDK) para para Windows.
 1. Abre el archivo descargado y sigue las instrucciones en pantalla para instalarlo.
 1. Verificar la instalación:
    - Abre la terminal o símbolo del sistema y ejecuta `java --version` para comprobar que Java está instalado correctamente.
@@ -32,7 +29,7 @@ Preparar el entorno para realizar las diversas prácticas a realizar durante el 
 
 ***
 
-### Descarga de IDE (Visual Studio Code)
+### Descarga de IDE (Visual Studio Code) ⋆.˚ ────୨ৎ──── ⋆.˚
 
 1. Descargar el instalador: Ve a la página oficial de [Visual Studio Code](https://code.visualstudio.com/download) y descarga la versión para Windows.
 1. Ejecutar el instalador: Abre el archivo `.exe` descargado y sigue los pasos de instalación.
@@ -56,7 +53,7 @@ Preparar el entorno para realizar las diversas prácticas a realizar durante el 
 
 ***
 
-### Descargar GIT
+### Descargar GIT ⋆.˚ ────୨ৎ──── ⋆.˚
 
 1. Descargar Git
    - Ve a la página oficial de [Git](https://git-scm.com/downloads).
@@ -82,7 +79,7 @@ Preparar el entorno para realizar las diversas prácticas a realizar durante el 
 
 ***
 
-### Crear una cuenta en GitHub
+### Crear una cuenta en GitHub ⋆.˚ ────୨ৎ──── ⋆.˚
 1. Ir a la página de registro:  
    - Visita [GitHub](https://github.com/join) y haz clic en **"Sign up"**.
 
@@ -97,7 +94,7 @@ Preparar el entorno para realizar las diversas prácticas a realizar durante el 
 1. Elegir un plan:  
    - Puedes seleccionar **GitHub Free** o **GitHub Pro**, según tus necesidades.
 
-1. Configurar autenticación en dos pasos (2FA):
+1. Configurar autenticación en dos pasos (2FA): 
    - Se recomienda activar la **autenticación en dos factores** para mayor seguridad.
 
 1. Explorar GitHub:
