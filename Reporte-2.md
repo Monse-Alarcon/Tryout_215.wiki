@@ -1,3 +1,4 @@
+
 # Primer Programa y Repositorio de Git ── .✦
 
 ## _**Primer programa en java**_ ✮ ⋆ ˚｡𖦹 ⋆｡°✩
@@ -64,23 +65,24 @@ Para crear un repositorio en GitHub, sigue estos pasos:
 2. **Crear un nuevo repositorio:** Haz clic en el ícono de tu perfil en la esquina superior derecha y selecciona "Your repositories". Luego, pulsa el botón **"New"** para crear un nuevo repositorio.
 3. **Configurar el repositorio:** Ingresa un nombre para el repositorio y una breve descripción (opcional). Decide si quieres que sea público o privado.
 4. **Crear el repositorio:** Haz clic en **"Create repository"**.
-5. **Agregar archivos y hacer commits:** 
+5. **Agregar archivos:** 
 
 
 
 
-  - Generar una clave SSH**
+  - Generar una clave SSH
 Si aún no tienes una clave SSH, créala con:
 ```bash
-ssh-keygen -t ed25519 -C "tu-correo@ejemplo.com"
+ssh-keygen -t ed25519 -C "124050107@upq.edu.mx"
+
 ```
 Si necesitas otro tipo de clave, puedes usar:
 ```bash
-ssh-keygen -t rsa -b 4096 -C "tu-correo@ejemplo.com"
+ssh-keygen -t rsa -b 4096 -C "124050107@upq.edu.mx"
 ```
-Guarda la clave en su ubicación predeterminada (`C:\Users\TuUsuario\.ssh\id_ed25519`).
+Guarda la clave en su ubicación predeterminada (`C:\Users\Monsee/.ssh/id_ed25519`).
 
-  - Acceder a la carpeta SSH y verificar archivos**
+  - Acceder a la carpeta SSH y verificar archivos
 Dirígete a la carpeta donde se guardó la clave SSH:
 ```bash
 cd .ssh
@@ -90,7 +92,7 @@ Muestra los archivos dentro de la carpeta para asegurarte de que la clave está 
 dir
 ```
 
-  - Obtener la clave pública para agregarla a GitHub**
+  - Obtener la clave pública para agregarla a GitHub
 Muestra el contenido de la clave pública para copiarla:
 ```bash
 cat id_ed25519.pub
@@ -108,13 +110,13 @@ Luego, agrega la clave al agente:
 ssh-add id_ed25519
 ```
 
-  - Configurar Git para usar SSH**
+  - Configurar Git para usar SSH
 En lugar de `https://`, usa la URL SSH para conectar tu repositorio:
 ```bash
 git remote add origin git@github.com:Monse-Alarcon/Tryout_215.git
 ```
 
-  - Subir archivos con SSH**
+  - Subir archivos con SSH
 A partir de aquí, cada vez que hagas `git push`, GitHub usará la clave SSH y no te pedirá contraseña:
 ```bash
 git push -u origin main
@@ -130,5 +132,5 @@ git commit -m "Pones comentario"
 git push
 git pull
 ```
-
+![Captura de pantalla 2025-05-14 165829](https://github.com/user-attachments/assets/bedce0ae-b644-4450-9f5e-39f70a5857db)
    
