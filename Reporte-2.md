@@ -58,4 +58,22 @@ Hola Mundo
 
 
 ## _**Repositorio de GitHub**_ ✮ ⋆ ˚｡𖦹 ⋆｡°✩
+Para crear un repositorio en GitHub, sigue estos pasos:
 
+1. **Accede a GitHub: ** Inicia sesión en tu cuenta de GitHub. 
+2. **Crear un nuevo repositorio:** Haz clic en el ícono de tu perfil en la esquina superior derecha y selecciona "Your repositories". Luego, pulsa el botón **"New"** para crear un nuevo repositorio.
+3. **Configurar el repositorio:** Ingresa un nombre para el repositorio y una breve descripción (opcional). Decide si quieres que sea público o privado.
+4. **Inicializar con archivos opcionales:** Puedes marcar la opción para inicializar el repositorio con un archivo `README.md`, agregar una licencia y configurar `.gitignore` para excluir archivos no deseados.
+5. **Crear el repositorio:** Haz clic en **"Create repository"**.
+6. **Clonar o conectar con tu proyecto local:** Si quieres trabajar localmente, copia la URL del repositorio y usa Git en tu terminal:
+   ```bash
+   git clone https://github.com/tu-usuario/tu-repositorio.git
+   ```
+7. **Agregar archivos y hacer commits:** Dentro del repositorio clonado, agrega archivos, realiza cambios y confirma con:
+   ```bash
+   git add .
+   git commit -m "Primer commit"
+   git push origin main
+   ```
+
+¡Y listo! Ahora tienes un repositorio en GitHub. ¿Quieres aprender más sobre cómo gestionarlo?
