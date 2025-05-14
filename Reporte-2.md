@@ -44,6 +44,7 @@ Si todo está bien, verás el mensaje en la terminal:
 ```
 Hello, World!
 ```
+![Captura de pantalla 2025-05-08 094308](https://github.com/user-attachments/assets/dc4e53f0-e331-4cf9-8366-4bd992b94b1e)
 
 📌 **Si tienes errores:**  
    - Asegúrate de que **Java JDK** esté instalado y configurado correctamente (`java -version` y `javac -version`).
